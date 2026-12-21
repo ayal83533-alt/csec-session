@@ -13,6 +13,7 @@
     "tailwindcss": "^4.3.4"
   },
   "scripts":{
-    "dev":"npx @tailwindcss/cli -i ./src/input.css -o ./output.css --watch"
+    "dev":"npx @tailwindcss/cli -i ./src/input.css -o ./output.css --watch",
+    "build":"npx @tailwindcss/cli -i ./src/input.css -o ./output.css && mkdir -p dist && rm -rf dist/* && cp -R task-manager dist/task-manager && cp output.css dist/output.css"
   }
 }
