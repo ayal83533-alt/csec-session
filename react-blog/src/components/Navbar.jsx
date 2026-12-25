@@ -6,7 +6,7 @@ function Navbar(){
                      : "hover:bg-green-50 text-gray-600 hover:text-green-700"}
          `;
     return (
-      <nav className="bg-white fixed w-full shadow-sm">
+      <nav className="bg-white fixed top-0 w-full shadow-sm">
         <div className="max-w-6xl mx-auto px-5 py-4  flex justify-between items-center">
             <h1 className="text-2xl font-bold text-green-700">MyBlog</h1>
         <div className="flex gap-5">

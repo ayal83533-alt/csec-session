@@ -40,11 +40,11 @@ function PostDetails() {
   }
 
   if (!post || !post.id) {
-    return <p className="text-center mt-10">Post not found.</p>;
+    return <p className="text-center mt-30">Post not found.</p>;
   }
 
   return (
-    <div className="max-w-3xl mx-auto p-6 mt-10 bg-white rounded-xl shadow">
+    <div className="max-w-3xl mx-auto p-6 mt-30 bg-white rounded-xl shadow">
 
       <p className="text-green-700 font-semibold mb-3">
         Post #{post.id}

@@ -50,7 +50,7 @@ function NewPost({ addPost }) {
   }
 
   return (
-    <div className="max-w-xl mx-auto p-6">
+    <div className="max-w-xl mx-auto p-6 mt-30">
 
       <h1 className="text-3xl font-bold mb-6 text-green-700">
         Create New Post

@@ -1,6 +1,6 @@
 function About() {
   return (
-    <div className="max-w-4xl mx-auto p-6">
+    <div className="max-w-4xl mx-auto p-6 mt-20">
 
       <h1 className="text-3xl font-bold text-green-700 mb-6">
         About MyBlog

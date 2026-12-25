@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 
 function NotFound() {
   return (
-    <div className="min-h-[70vh] flex flex-col items-center justify-center text-center p-6">
+    <div className="min-h-[70vh] mt-50 flex flex-col items-center justify-center text-center p-6">
 
       <h1 className="text-8xl font-bold text-green-700">
         404
