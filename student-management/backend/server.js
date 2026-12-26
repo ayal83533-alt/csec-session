@@ -9,13 +9,10 @@ const app = express();
 const PORT = 1000;
 
 
-// MIDDLEWARE
 app.use(cors());
 
 app.use(express.json());
 
-
-// HOME ROUTE
 app.get("/", (req, res) => {
 
     res.status(200).json({
@@ -26,11 +23,8 @@ app.get("/", (req, res) => {
 });
 
 
-// STUDENT ROUTES
 app.use("/api/students", studentRoutes);
 
-
-// HANDLE UNKNOWN ROUTES
 app.use((req, res) => {
 
     res.status(404).json({
@@ -41,7 +35,6 @@ app.use((req, res) => {
 });
 
 
-// GLOBAL ERROR HANDLER
 app.use((err, req, res, next) => {
 
     console.error(err.stack);
@@ -53,8 +46,6 @@ app.use((err, req, res, next) => {
 
 });
 
-
-// START SERVER
 app.listen(PORT, () => {
 
     console.log(`Server running on http://localhost:${PORT}`);
